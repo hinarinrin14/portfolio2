@@ -1,0 +1,324 @@
+@charset "utf-8";
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #EFE8DD;
+  color: #333;
+}
+
+
+header {
+  background-color: #EFE8DD;
+  text-align: center;
+  padding: 110px 110px 110px;
+}
+
+header h1 {
+  font-size: 100px;
+  color: #EE6C8A;
+  margin: 0;
+  font-family: "ads-mambo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+/* 共通セクション */
+section {
+  padding: 20px 20px;
+  max-width: 960px;
+  margin: auto;
+  background: white;
+  margin-bottom: 30px;
+  border-radius: 30px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+h2  {
+  font-size: 40px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+  font-family: "ads-mambo", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+p{
+	font-size: 20px;
+	
+}
+
+/* 自己紹介 */
+.intro-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.profile-photo {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.intro-text {
+  font-size: 20px;
+  margin-left: 20px;
+  
+}
+
+/* ===== Career (履歴) ===== */
+.career h3 {
+  font-size: 24px;
+  margin: 8px 0 16px;
+  font-weight: 600;
+}
+
+
+/* カード内の余白を少し増やす */
+.career-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+  padding: 18px 18px 10px;
+  margin-top: 10px;
+}
+
+/* タイムライン */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 16px;
+  position: relative;
+  border-left: 3px solid darkcyan; /* ガイド線 */
+}
+.timeline li {
+  position: relative;
+  margin: 0 0 18px 0;
+  padding-left: 14px;
+}
+.timeline .dot {
+  position: absolute;
+  left: -9px; /* 線の中央に丸を重ねる */
+  top: 2px;
+  width: 12px;
+  height: 12px;
+  background: #EE6C8A;           /* 既存アクセントに合わせる */
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px rgba(0,0,0,0.05);
+}
+.timeline time {
+  display: inline-block;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.timeline .content p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+/* 箇条書き（インターン・大学） */
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.list li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  column-gap: 12px;
+  row-gap: 6px;
+  padding: 10px 0;
+  border-bottom: 1px dashed rgba(0,0,0,0.1);
+}
+.list li:last-child { border-bottom: none; }
+
+.period {
+  white-space: nowrap;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(0,139,139,0.1); /* darkcyan系の淡色 */
+  color: #0b6b6b;                   /* darkcyanの濃いめ */
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.badge {
+  white-space: nowrap;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 8px;
+  background: #EE6C8A; /* 既存のピンク */
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.item-text {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+
+/* スキル */
+.skills .tools {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.skills .tools img {
+  width: 100px;
+  height: 100px;
+}
+
+/* 作品 */
+.works {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.work {
+  width: 300px;
+  text-align: center;
+}
+
+.work img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.sakuhin {
+  font-size: 25px;
+  margin-bottom: 8px;
+
+  
+}
+
+.description {
+  font-size: 14px;
+  color: #666;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  background-color: #EE6C8A;
+  color: white;
+}
+
+/*==================================================
+スライダーのためのcss
+===================================*/
+.slider img {
+    width:100%;/*スライダー内の画像を横幅100%に*/
+    height:auto;
+}
+
+/*slickのJSで書かれるタグ内、スライド左右の余白調整*/
+
+.slider .slick-slide {
+    margin:0 10px;/*スライド左右の余白調整*/
+	margin-bottom: 150px;
+}
+
+
+/*========= レイアウトのためのCSS ===============*/
+
+
+h2 {
+    text-align:center;
+    padding:10px;
+}
+
+ul{
+	margin:0;
+	padding: 0;
+	list-style: none;
+}
+
+a{
+	color: #333;
+}
+
+a:hover,
+a:active{
+	text-decoration: none;
+}
+
+/*========= スクロールダウンのためのCSS ===============*/
+
+/*====== 9-1-1 縦線が動いてスクロールを促す =======*/
+
+/*スクロールダウン全体の場所*/
+.scrolldown1{
+    /*描画位置※位置は適宜調整してください*/
+	position:absolute;
+	left:50%;
+	bottom:10px;
+    /*全体の高さ*/
+	height:200px;
+}
+
+/*Scrollテキストの描写*/
+.scrolldown1 span{
+    /*描画位置*/
+	position: absolute;
+	left:-15px;
+	top: -15px;
+    /*テキストの形状*/
+	color: #EE6C8A;
+	font-size: 0.9rem;
+	letter-spacing: 0.05em;
+}
+
+/* 線の描写 */
+.scrolldown1::after{
+	content: "";
+    /*描画位置*/
+	position: absolute;
+	top: 0;
+    /*線の形状*/
+	width: 2px;
+	height: 30px;
+	background: #EE6C8A;
+    /*線の動き1.4秒かけて動く。永遠にループ*/
+	animation: pathmove 1.4s ease-in-out infinite;
+	opacity:0;
+}
+
+/*高さ・位置・透過が変化して線が上から下に動く*/
+@keyframes pathmove{
+	0%{
+		height:0;
+		top:0;
+		opacity: 0;
+	}
+	30%{
+		height:30px;
+		opacity: 1;
+	}
+	100%{
+		height:0;
+		top:50px;
+		opacity: 0;
+	}
+}
+
